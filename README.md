@@ -1,1 +1,3 @@
-# TED-Loja-de-Eletr-nicos
+# TED-Loja de Eletrnicos
+
+Trabalho feito individual
